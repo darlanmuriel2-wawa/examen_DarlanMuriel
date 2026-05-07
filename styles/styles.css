@@ -1,0 +1,106 @@
+/* --- SELECTORES DE ETIQUETA --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f4f4f9;
+}
+
+/* --- SELECTOR DE ID Y POSITION STICKY --- */
+#main-header {
+    background-color: #1a1a2e;
+    color: white;
+    padding: 1rem;
+    position: sticky; /* Requisito */
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* --- SELECTOR DE CLASE Y DISPLAY INLINE-BLOCK --- */
+.menu-nav li {
+    display: inline-block; /* Requisito */
+    margin-left: 20px;
+}
+
+.menu-nav a {
+    color: #00d2ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* --- SELECTOR DE DESCENDENCIA --- */
+main section h2 {
+    color: #16213e;
+    text-align: center;
+}
+
+/* --- POSITION RELATIVE Y ABSOLUTE --- */
+.banner {
+    position: relative; /* Requisito */
+    padding: 40px;
+    background: #ffffff;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 10px;
+}
+
+.img-promo {
+    display: block; /* Requisito */
+    width: 100%;
+    max-width: 400px;
+    margin: 10px auto;
+}
+
+/* --- ESTILOS DEL FORMULARIO --- */
+.form-container {
+    max-width: 500px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.grupo-input {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box; /* Para que el padding no desborde el ancho */
+}
+
+.btn-enviar {
+    background-color: #00d2ff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* --- POSITION FIXED --- */
+.footer-fixed {
+    position: fixed; /* Requisito */
+    bottom: 0;
+    width: 100%;
+    background: #1a1a2e;
+    color: white;
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+footer {
+    background: #1a1a2e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
