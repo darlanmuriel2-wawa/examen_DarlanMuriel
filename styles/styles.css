@@ -1,4 +1,9 @@
 
+.verificacion-docente{
+ border: 3px dotted purple;
+}
+
+
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
@@ -109,4 +114,6 @@ footer {
     text-align: center;
     padding: 20px;
     margin-top: 20px;
+ 
 }
+
