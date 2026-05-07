@@ -1,16 +1,16 @@
-/* --- SELECTORES DE ETIQUETA --- */
+
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
     background-color: #f4f4f9;
 }
 
-/* --- SELECTOR DE ID Y POSITION STICKY --- */
+
 #main-header {
     background-color: #1a1a2e;
     color: white;
     padding: 1rem;
-    position: sticky; /* Requisito */
+    position: sticky; 
     top: 0;
     z-index: 100;
     display: flex;
@@ -18,9 +18,9 @@ body {
     align-items: center;
 }
 
-/* --- SELECTOR DE CLASE Y DISPLAY INLINE-BLOCK --- */
+
 .menu-nav li {
-    display: inline-block; /* Requisito */
+    display: inline-block;
     margin-left: 20px;
 }
 
@@ -30,15 +30,15 @@ body {
     font-weight: bold;
 }
 
-/* --- SELECTOR DE DESCENDENCIA --- */
+
 main section h2 {
     color: #16213e;
     text-align: center;
 }
 
-/* --- POSITION RELATIVE Y ABSOLUTE --- */
+
 .banner {
-    position: relative; /* Requisito */
+    position: relative; 
     padding: 40px;
     background: #ffffff;
     margin: 20px auto;
@@ -47,17 +47,23 @@ main section h2 {
 }
 
 .img-promo {
-    display: block; /* Requisito */
+    display: block; 
     width: 100%;
     max-width: 400px;
     margin: 10px auto;
 }
 
-/* --- ESTILOS DEL FORMULARIO --- */
+.img2 {
+    display: block; 
+    width: 100%;
+    max-width: 300px;
+    margin: 10px auto;
+}
+
 .form-container {
     max-width: 500px;
     margin: 50px auto;
-    background: white;
+    background: gray;
     padding: 30px;
     border-radius: 15px;
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
@@ -75,7 +81,7 @@ label {
 input, textarea {
     width: 100%;
     padding: 8px;
-    box-sizing: border-box; /* Para que el padding no desborde el ancho */
+    box-sizing: border-box; 
 }
 
 .btn-enviar {
@@ -86,9 +92,9 @@ input, textarea {
     border-radius: 5px;
 }
 
-/* --- POSITION FIXED --- */
+
 .footer-fixed {
-    position: fixed; /* Requisito */
+    position: fixed;
     bottom: 0;
     width: 100%;
     background: #1a1a2e;
