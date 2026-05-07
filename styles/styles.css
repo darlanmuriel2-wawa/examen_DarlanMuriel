@@ -1,0 +1,108 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f4f4f9;
+}
+
+
+.main-header{
+    background-color: #1a1a2e;
+    color: white;
+    padding: 1rem;
+    position:sticky; 
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.menu-nav li {
+    display: inline-block; 
+    margin-left: 20px;
+}
+
+.menu-nav a {
+    color: #00d2ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+main section h2 {
+    color: #16213e;
+    text-align: center;
+}
+
+
+.banner {
+    position: relative;
+    padding: 40px;
+    background: burlywood;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 10px;
+}
+
+.img {
+    display: block; 
+    width: 100%;
+    max-width: 400px;
+    margin: 10px auto;
+}
+
+.form-container {
+    max-width: 500px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.grupo-input {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box; 
+}
+
+.btn-enviar {
+    background-color: #00d2ff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+
+.footer-fixed {
+    position: fixed; 
+    bottom: 0;
+    width: 100%;
+    background: #1a1a2e;
+    color: white;
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+footer {
+    background: #1a1a2e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+.position-sticky {
+  position: sticky;
+  top: 0;
+}
